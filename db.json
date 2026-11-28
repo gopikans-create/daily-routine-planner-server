@@ -1,0 +1,97 @@
+{
+  "tasks": [
+    {
+      "title": "complete project",
+      "category": "Study",
+      "date": "2026-11-29",
+      "time": "09:00",
+      "status": "Pending",
+      "notes": "",
+      "id": 2
+    },
+    {
+      "title": "cleaning",
+      "category": "Home",
+      "date": "2026-11-28",
+      "time": "10:00",
+      "status": "Pending",
+      "notes": "",
+      "id": 3
+    }
+  ],
+  "habits": [
+    {
+      "id": 1,
+      "name": "Drink 2L water",
+      "done": false,
+      "completedDates": []
+    },
+    {
+      "id": 2,
+      "name": "Read for 20 minutes",
+      "done": false,
+      "completedDates": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Move your body",
+      "done": false,
+      "completedDates": [
+        "2026-11-27"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Journal before bed",
+      "done": false,
+      "completedDates": [
+        "2026-11-27"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "name": "GOPIKA.N.S",
+      "email": "gopikansuresh1@gmail.com",
+      "password": "123",
+      "loggedIn": false,
+      "loginDate": "2026-11-27T18:44:34.963Z",
+      "createdAt": "2026-11-27T18:44:34.963Z",
+      "id": 1
+    }
+  ],
+  "notes": [
+    {
+      "title": "Things I want to learn",
+      "text": "React, advanced JavaScript, Node.js and MongoDB",
+      "pinned": false,
+      "date": "2026-11-27",
+      "id": 1
+    },
+    {
+      "title": "Project ideas",
+      "text": "Build a beautiful productivity application with goals and habits.",
+      "pinned": false,
+      "date": "2026-11-27",
+      "id": 2
+    },
+    {
+      "title": "Remember",
+      "text": "Small consistent steps are better than waiting for motivation.",
+      "pinned": false,
+      "date": "2026-11-27",
+      "id": 3
+    }
+  ],
+  "goals": [
+    {
+      "title": "Build a portfolio",
+      "category": "Career",
+      "progress": 0,
+      "target": "Dec 30",
+      "id": 1
+    }
+  ]
+}
